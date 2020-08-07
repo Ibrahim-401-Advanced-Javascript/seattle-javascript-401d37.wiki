@@ -17,17 +17,15 @@
 ### How to think like a programmer
 
 * Understand the problem:
-- We have a good understanding of a problem when we can explain it in plain-speak
+We have a good understanding of a problem when we can explain it in plain-speak
 * Plan the solution: 
-- Think of a manual solution (with steps), then pseudocode
+Think of a manual solution (with steps), then pseudocode
 * Divide the problem:
-- Complex problems can't be solved all at once. It's important to reduce the problem into solveable chunks, then connect the dots
+Complex problems can't be solved all at once. It's important to reduce the problem into solveable chunks, then connect the dots
 * Get Unstuck:
-- Debug
-- Look at the problem from another angle and try to identify general principles that could be of service to the solution
-- Google it
+Debug, Look at the problem from another angle and try to identify general principles that could be of service to the solution, and Google it
 * Practice problem-solving:
-- most employers prioritize problem-solving skills over other qualifications
+Most employers prioritize problem-solving skills over other qualifications
 
 
 ### The 5 Whys
