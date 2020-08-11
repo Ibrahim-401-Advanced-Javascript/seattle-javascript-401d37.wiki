@@ -15,8 +15,11 @@ It puts modules in place so that node can find them and so that dependency confl
 
 4. Provide code snippets showing 3 different ways to export a function from a node module.
 * export a string or other data from app.js
+<br>
 `module.exports = 'MyDataName';`
-
+<br>
+import the string to use it in index.js
+<br>
 `const data = require('./app.js');` <br>
 `console.log(data);`
 
