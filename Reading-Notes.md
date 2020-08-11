@@ -14,13 +14,8 @@ NPM is used publish, discover, install, and develop node programs. [npm docs](ht
 It puts modules in place so that node can find them and so that dependency conflicts may be managed effectively.
 
 4. Provide code snippets showing 3 different ways to export a function from a node module.
-export a string or other data from app.js
-`module.exports = 'MyDataName';`
-<br>
-import the string to use it in index.js
-<br>
-`const data = require('./app.js');` <br>
-`console.log(data);`
+
+
 
 
 ### Vocabulary
