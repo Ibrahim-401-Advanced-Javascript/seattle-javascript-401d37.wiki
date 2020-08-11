@@ -10,7 +10,7 @@ A module is a single file (or set of files within one import) that are utilized 
 A package is a collection of modules. 
 
 3. What does the node package manager do?
-NPM is used publish, discover, install, and develop node programs. [npm docs](https://docs.npmjs.com/cli/npm.html)
+NPM is used publish, discover, install, and develop node programs. [npm docs](https://docs.npmjs.com/cli/npm.html) <br>
 It puts modules in place so that node can find them and so that dependency conflicts may be managed effectively.
 
 4. Provide code snippets showing 3 different ways to export a function from a node module.
