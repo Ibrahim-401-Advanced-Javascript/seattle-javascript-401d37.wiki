@@ -17,8 +17,8 @@ It puts modules in place so that node can find them and so that dependency confl
 * export a string or other data from app.js
 `module.exports = 'MyDataName';`
 
-`const data = require('./app.js');
-console.log(data);`
+`const data = require('./app.js');` <br>
+`console.log(data);`
 
 
 ### Vocabulary
